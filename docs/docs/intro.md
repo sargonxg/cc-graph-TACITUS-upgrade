@@ -55,5 +55,5 @@ uvx create-context-graph --list-domains
 
 ## What's Next
 
-- **[Your First Context Graph App](./tutorials/first-context-graph-app)** -- step-by-step tutorial to create, run, and explore a generated application.
-- **[Customizing Your Domain Ontology](./tutorials/customizing-domain-ontology)** -- learn how to modify entity types, relationships, and agent tools in your domain YAML.
+- **[Your First Context Graph App](./tutorials/first-context-graph-app.md)** -- step-by-step tutorial to create, run, and explore a generated application.
+- **[Customizing Your Domain Ontology](./tutorials/customizing-domain-ontology.md)** -- learn how to modify entity types, relationships, and agent tools in your domain YAML.

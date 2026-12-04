@@ -147,4 +147,4 @@ Watch the decision trace panel as the agent processes each query -- you will see
 
 ## What's Next
 
-- **[Customizing Your Domain Ontology](./customizing-domain-ontology)** -- modify entity types, relationships, and agent tools to fit your use case.
+- **[Customizing Your Domain Ontology](./customizing-domain-ontology.md)** -- modify entity types, relationships, and agent tools to fit your use case.
