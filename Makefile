@@ -1,6 +1,6 @@
 # Create Context Graph — Development Makefile
 
-.PHONY: install test test-slow test-matrix smoke-test lint build publish-pypi publish-npm \
+.PHONY: install test test-slow test-matrix smoke-test docs-links lint build publish-pypi publish-npm \
         docs docs-build docs-serve scaffold clean help
 
 ## Setup
@@ -30,6 +30,9 @@ smoke-test:  ## E2E smoke test: scaffold, start, and chat for 3 key frameworks (
 	uv run python scripts/e2e_smoke_test.py --domain financial-services --framework pydanticai --quick
 	uv run python scripts/e2e_smoke_test.py --domain real-estate --framework google-adk --quick
 	uv run python scripts/e2e_smoke_test.py --domain trip-planning --framework strands --quick
+
+docs-links:  ## Credential-free docs/tutorial link smoke check (no publish)
+	python3 scripts/check_docs_links.py
 
 ## Linting
 

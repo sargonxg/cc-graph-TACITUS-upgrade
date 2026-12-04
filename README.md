@@ -16,6 +16,20 @@ Inspect a graph-application generator and its conflict-analysis vocabulary befor
 Research: [RAG](https://arxiv.org/abs/2005.11401), [long-context evidence use](https://arxiv.org/abs/2307.03172), [GraphRAG](https://arxiv.org/abs/2404.16130). [What TACITUS borrows, adds and still needs to measure](https://github.com/sargonxg/sargonxg/blob/main/docs/RESEARCH_AND_DESIGN.md).
 <!-- /tacitus-practical-entry -->
 
+## Quickstart (verified locally)
+
+Credential-free install and checks. Do **not** publish packages from this historical fork.
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -e '.[dev]'
+python -m pytest -q tests/test_cli.py tests/test_config.py tests/test_ontology.py
+nexus-conflict-graph --help
+python3 scripts/check_docs_links.py
+```
+
+Tutorial markdown entry points that should stay linked: `docs/docs/intro.md`, `docs/docs/tutorials/first-context-graph-app.md`, `docs/docs/tutorials/customizing-domain-ontology.md`.
 
 [![TACITUS](https://img.shields.io/badge/TACITUS-historical%20prototype-6B7280)](https://tacitus.me)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
