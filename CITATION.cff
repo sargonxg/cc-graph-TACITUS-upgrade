@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite this repository."
+title: "Context Graph TACITUS Upgrade"
+type: software
+authors:
+  - given-names: Giulio
+    family-names: Catanzariti
+    affiliation: TACITUS
+    email: giulio@tacitus.me
+repository-code: "https://github.com/sargonxg/cc-graph-TACITUS-upgrade"
+url: "https://github.com/sargonxg/cc-graph-TACITUS-upgrade"
+license: Apache-2.0
