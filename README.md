@@ -1,5 +1,7 @@
 # NEXUS — historical TACITUS prototype
 
+
+**Verify in ~10 minutes:** [docs/GOLDEN_PATH.md](docs/GOLDEN_PATH.md)
 [Why this repo](docs/ADVANTAGE.md)
 
 [Engineer tour](docs/TOUR.md)
