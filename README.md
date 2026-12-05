@@ -1,5 +1,7 @@
 # NEXUS — historical TACITUS prototype
 
+[Why this repo](docs/ADVANTAGE.md)
+
 [Engineer tour](docs/TOUR.md)
 
 <!-- tacitus-practical-entry -->
