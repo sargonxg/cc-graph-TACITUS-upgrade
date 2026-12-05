@@ -1,3 +1,5 @@
+> **Historical only — not the current TACITUS product path.** Kept public for provenance. Supported check: [docs/GOLDEN_PATH.md](docs/GOLDEN_PATH.md) (`python3 scripts/check_docs_links.py`). Current portfolio entry: [inspectable advantage](https://github.com/sargonxg/sargonxg/blob/main/docs/INSPECTABLE_ADVANTAGE.md).
+
 # NEXUS — historical TACITUS prototype
 
 
