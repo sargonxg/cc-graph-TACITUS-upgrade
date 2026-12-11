@@ -1,25 +1,21 @@
-name: Publish to npm
+# Historical NEXUS prototype: retained for provenance, not package distribution.
+# This workflow intentionally performs no registry publication.
+name: Historical repository verification
 
 on:
+  pull_request:
   push:
     tags:
       - "v*"
 
 jobs:
-  publish:
-    name: Publish npm wrapper to npm
+  docs-integrity:
+    name: Verify historical documentation
     runs-on: ubuntu-latest
-
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-
-      - uses: actions/setup-node@v4
         with:
-          node-version: "20"
-          registry-url: "https://registry.npmjs.org"
-
-      - name: Publish to npm
-        working-directory: npm-wrapper
-        run: npm publish --access public
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+          persist-credentials: false
+      - name: Check documented golden path
+        run: python3 scripts/check_docs_links.py
