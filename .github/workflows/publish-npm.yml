@@ -1,21 +1,16 @@
-# Historical NEXUS prototype: retained for provenance, not package distribution.
-# This workflow intentionally performs no registry publication.
-name: Historical repository verification
-
+name: Historical documentation
 on:
   pull_request:
   push:
-    tags:
-      - "v*"
-
+    tags: ["v*"]
+permissions:
+  contents: read
 jobs:
-  docs-integrity:
-    name: Verify historical documentation
-    runs-on: ubuntu-latest
+  documentation:
+    runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - name: Check documented golden path
-        run: python3 scripts/check_docs_links.py
+      - run: python3 -I scripts/check_docs_links.py
